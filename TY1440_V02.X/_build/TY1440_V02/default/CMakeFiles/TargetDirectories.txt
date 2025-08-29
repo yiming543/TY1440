@@ -1,0 +1,4 @@
+D:/yiming/00work/TY1440_V02.X/_build/TY1440_V02/default/CMakeFiles/TY1440_V02_default_default_XC8_compile.dir
+D:/yiming/00work/TY1440_V02.X/_build/TY1440_V02/default/CMakeFiles/TY1440_V02_default_image_eAqngvky.dir
+D:/yiming/00work/TY1440_V02.X/_build/TY1440_V02/default/CMakeFiles/edit_cache.dir
+D:/yiming/00work/TY1440_V02.X/_build/TY1440_V02/default/CMakeFiles/rebuild_cache.dir
